@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linux Server Administration Project</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f2f4f8;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #2c3e50;
+            padding: 20px;
+            color: white;
+            text-align: center;
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 12px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #e1e1e1;
+            padding-bottom: 5px;
+        }
+        ul {
+            line-height: 1.7;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            color: #777;
+        }
+        .info-box {
+            background: #ecf0f1;
+            padding: 15px;
+            border-left: 5px solid #2980b9;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Secure Linux Server Administration Project</h1>
+</header>
+
+<div class="container">
+
+    <div class="info-box">
+        <p>This EC2 instance is configured as a secure Linux environment featuring email services, firewall rules, SSH hardening, monitoring, and more.</p>
+    </div>
+
+    <h2>Configured Components</h2>
+    <ul>
+        <li><b>User & Group Management</b> – Proper team-based folder structure using groups and SGID.</li>
+        <li><b>SSH Hardening</b> – Key-only login, disabled passwords, and secure SSH configuration.</li>
+        <li><b>Firewall Rules</b> – Firewalld configured for least-privilege access.</li>
+        <li><b>Postfix Mail Server</b> – Local mail delivery using Maildir format.</li>
+        <li><b>Dovecot IMAP Server</b> – Secure IMAP access through port 993.</li>
+        <li><b>NGINX Web Server</b> – Hosting this documentation interface.</li>
+        <li><b>Monitoring (Node Exporter)</b> – System metrics exposed for Prometheus.</li>
+    </ul>
+
+    <h2>System Information</h2>
+    <ul>
+        <li>Hostname: <code>$(hostname)</code></li>
+        <li>Uptime: <code>$(uptime -p)</code></li>
+        <li>Active Users: <code>$(who | wc -l)</code></li>
+        <li>Active Services: Postfix, Dovecot, NGINX</li>
+    </ul>
+
+</div>
+
+<footer>
+    © 2025 – Secure Linux Server Administration Project | Amazon Linux 2023
+</footer>
+
+</body>
+</html>
